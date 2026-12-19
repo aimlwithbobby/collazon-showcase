@@ -30,3 +30,16 @@ Students can search by keyword and narrow results by category, condition, price 
 ![Sign-in dialog with Google and email options](screenshots/login.png)
 
 </details>
+
+## Publishing a listing
+
+A student adds photos, a description, the condition and the terms of the exchange. An administrator reviews the submission before it appears in the marketplace. Students can report a listing for further review.
+
+```mermaid
+flowchart LR
+    A[Student submits item] --> B[Admin review]
+    B -->|Approved| C[Public listing]
+    B -->|Rejected| D[Stays unpublished]
+    C --> E[Student contacts owner]
+    E --> F[Campus handover]
+```
