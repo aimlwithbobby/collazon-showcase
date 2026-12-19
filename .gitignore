@@ -1,0 +1,11 @@
+# Only publish reviewed showcase files
+/*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/ARCHITECTURE.md
+!/screenshots/
+/screenshots/*
+!/screenshots/home.png
+!/screenshots/login.png
+!/screenshots/marketplace.png
