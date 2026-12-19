@@ -43,3 +43,7 @@ flowchart LR
     C --> E[Student contacts owner]
     E --> F[Campus handover]
 ```
+
+## Engineering
+
+Built with Next.js, React, TypeScript, Tailwind CSS, Supabase and PostgreSQL. [Explore the architecture](ARCHITECTURE.md) to see how the app separates public listings from private conversations.
