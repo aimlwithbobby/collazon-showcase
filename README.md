@@ -47,3 +47,7 @@ flowchart LR
 ## Engineering
 
 Built with Next.js, React, TypeScript, Tailwind CSS, Supabase and PostgreSQL. [Explore the architecture](ARCHITECTURE.md) to see how the app separates public listings from private conversations.
+
+---
+
+Created by [Bobby](https://github.com/aimlwithbobby) · [Usage and permissions](NOTICE.md)
