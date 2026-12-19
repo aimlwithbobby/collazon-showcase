@@ -16,3 +16,17 @@ Students can find a second-hand textbook, borrow engineering equipment for a sem
 Students can search by keyword and narrow results by category, condition, price or campus. The marketplace separates items for sale, rentals, swaps and free giveaways.
 
 ![Marketplace filters and listings including an engineering drafter and free earphones](screenshots/marketplace.png)
+
+## From browsing to a handover
+
+1. **Browse** the listings as a guest.
+2. **Sign in** to save an item or contact its owner.
+3. **Discuss** the condition, price and pickup details in a private conversation.
+4. **Meet on campus** to inspect the item and complete the exchange. Collazon does not process payments.
+
+<details>
+<summary>View the sign-in screen</summary>
+
+![Sign-in dialog with Google and email options](screenshots/login.png)
+
+</details>
